@@ -1,76 +1,71 @@
 {
- "updated": "2026-11-28T13:20:56.961Z",
+ "updated": "2026-12-05T13:32:26.036Z",
  "menus": {
   "9-4": {
    "municipio": "VII",
    "ciclo": "Infanzia",
    "days": [
     {
-     "date": "2026-11-30",
-     "spuntino": "Fette biscottate con cioccolata al latte/fondente",
+     "date": "2026-12-07",
+     "spuntino": "Plum cake allo yogurt",
      "pranzo": [
-      "Lasagna",
-      "Fagiolini all'olio",
-      "Pane",
+      "Risotto allo zafferano",
+      "Straccetti di pollo cremolati",
+      "Patate al forno",
+      "Pane integrale",
       "Frutta"
      ],
-     "merenda": "Frutta di stagione",
+     "merenda": "Banana",
      "note": "",
      "disponibile": true
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-08",
+     "spuntino": "",
+     "pranzo": [],
+     "merenda": "",
+     "note": "",
+     "disponibile": false
+    },
+    {
+     "date": "2026-12-09",
+     "spuntino": "Yogurt",
+     "pranzo": [
+      "Pasta con fagioli",
+      "Uova strapazzate/Frittata",
+      "Bieta all'olio",
+      "Pane",
+      "Frutta"
+     ],
+     "merenda": "Focaccia rossa soffice",
+     "note": "",
+     "disponibile": true
+    },
+    {
+     "date": "2026-12-10",
      "spuntino": "Cracker",
      "pranzo": [
-      "Riso con piselli",
-      "Tortino di limanda",
-      "Patate all'olio",
+      "Pasta al cavolfiore bianco",
+      "Medaglioni di limanda",
+      "Insalata verde",
       "Pane",
-      "Frutta"
+      "Spremuta di arancia"
      ],
-     "merenda": "Succo di frutta senza zuccheri aggiunti e biscotti frollini al miele",
+     "merenda": "Frutta di stagiole con biscotti frollini al cacao",
      "note": "",
      "disponibile": true
     },
     {
-     "date": "2026-12-02",
-     "spuntino": "Schiacciatine",
+     "date": "2026-12-11",
+     "spuntino": "Fette biscottate con cioccolata al latte/fondente",
      "pranzo": [
-      "Pasta al burro e parmigiano",
-      "Petto o bocconcini di pollo al limone",
+      "Pasta rosa",
+      "Polpette di carne mista al pomodoro",
       "Spinaci all'olio",
       "Pane",
       "Frutta"
      ],
-     "merenda": "Panino all'olio con marmellata",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-03",
-     "spuntino": "Yogurt",
-     "pranzo": [
-      "Pasta alla pizzaiola",
-      "Crescenza",
-      "Carote al tegame",
-      "Pane",
-      "Frutta"
-     ],
-     "merenda": "Focaccia bianca",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-04",
-     "spuntino": "Plum cake allo yogurt",
-     "pranzo": [
-      "Pasta con legumi misti",
-      "Uova strapazzate/Frittata",
-      "Broccoli romaneschi all'olio",
-      "Pane",
-      "Frutta"
-     ],
-     "merenda": "Banana",
+     "merenda": "Frutta di stagione",
      "note": "",
      "disponibile": true
     }
