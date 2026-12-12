@@ -1,18 +1,46 @@
 {
- "updated": "2026-12-05T13:32:26.036Z",
+ "updated": "2026-12-12T19:53:53.596Z",
  "menus": {
   "9-4": {
    "municipio": "VII",
    "ciclo": "Infanzia",
    "days": [
     {
-     "date": "2026-12-07",
+     "date": "2026-12-14",
+     "spuntino": "Schiacciatine",
+     "pranzo": [
+      "Tortellini al burro e parmigiano",
+      "Bocconcini di tacchino",
+      "Carote alla julienne",
+      "Pane",
+      "Frutta"
+     ],
+     "merenda": "Panino all'olio con marmellata",
+     "note": "",
+     "disponibile": true
+    },
+    {
+     "date": "2026-12-15",
+     "spuntino": "Yogurt",
+     "pranzo": [
+      "Pasta e lenticchie",
+      "Uova strapazzate/Frittata",
+      "Fagiolini all'olio",
+      "Pane",
+      "Frutta"
+     ],
+     "merenda": "Focaccia bianca",
+     "note": "",
+     "disponibile": true
+    },
+    {
+     "date": "2026-12-16",
      "spuntino": "Plum cake allo yogurt",
      "pranzo": [
-      "Risotto allo zafferano",
-      "Straccetti di pollo cremolati",
-      "Patate al forno",
-      "Pane integrale",
+      "Pasta al trito vegetale",
+      "Tortino di limanda",
+      "Insalata verde",
+      "Pane",
       "Frutta"
      ],
      "merenda": "Banana",
@@ -20,52 +48,29 @@
      "disponibile": true
     },
     {
-     "date": "2026-12-08",
-     "spuntino": "",
-     "pranzo": [],
-     "merenda": "",
-     "note": "",
-     "disponibile": false
-    },
-    {
-     "date": "2026-12-09",
-     "spuntino": "Yogurt",
-     "pranzo": [
-      "Pasta con fagioli",
-      "Uova strapazzate/Frittata",
-      "Bieta all'olio",
-      "Pane",
-      "Frutta"
-     ],
-     "merenda": "Focaccia rossa soffice",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-10",
-     "spuntino": "Cracker",
-     "pranzo": [
-      "Pasta al cavolfiore bianco",
-      "Medaglioni di limanda",
-      "Insalata verde",
-      "Pane",
-      "Spremuta di arancia"
-     ],
-     "merenda": "Frutta di stagiole con biscotti frollini al cacao",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-11",
+     "date": "2026-12-17",
      "spuntino": "Fette biscottate con cioccolata al latte/fondente",
      "pranzo": [
-      "Pasta rosa",
-      "Polpette di carne mista al pomodoro",
-      "Spinaci all'olio",
+      "Risotto al ragù di carne",
+      "Tortino di patate",
       "Pane",
       "Frutta"
      ],
      "merenda": "Frutta di stagione",
+     "note": "",
+     "disponibile": true
+    },
+    {
+     "date": "2026-12-18",
+     "spuntino": "Cracker",
+     "pranzo": [
+      "Crema di verdure con pasta",
+      "Ricotta",
+      "Cavolfiori gratinati",
+      "Pane",
+      "Frutta"
+     ],
+     "merenda": "Succo di frutta senza zuccheri aggiunti e biscotti frollini al miele",
      "note": "",
      "disponibile": true
     }
