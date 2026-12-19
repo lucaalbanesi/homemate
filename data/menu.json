@@ -1,78 +1,61 @@
 {
- "updated": "2026-12-12T19:53:53.596Z",
+ "updated": "2026-12-19T10:12:23.375Z",
  "menus": {
   "9-4": {
    "municipio": "VII",
    "ciclo": "Infanzia",
    "days": [
     {
-     "date": "2026-12-14",
-     "spuntino": "Schiacciatine",
-     "pranzo": [
-      "Tortellini al burro e parmigiano",
-      "Bocconcini di tacchino",
-      "Carote alla julienne",
-      "Pane",
-      "Frutta"
-     ],
-     "merenda": "Panino all'olio con marmellata",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-21",
      "spuntino": "Yogurt",
      "pranzo": [
-      "Pasta e lenticchie",
-      "Uova strapazzate/Frittata",
-      "Fagiolini all'olio",
+      "Pasta e piselli",
+      "Caciotta dolce",
+      "Finocchi gratinati",
       "Pane",
       "Frutta"
      ],
-     "merenda": "Focaccia bianca",
+     "merenda": "Focaccia rossa soffice",
      "note": "",
      "disponibile": true
     },
     {
-     "date": "2026-12-16",
-     "spuntino": "Plum cake allo yogurt",
-     "pranzo": [
-      "Pasta al trito vegetale",
-      "Tortino di limanda",
-      "Insalata verde",
-      "Pane",
-      "Frutta"
-     ],
-     "merenda": "Banana",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-17",
-     "spuntino": "Fette biscottate con cioccolata al latte/fondente",
-     "pranzo": [
-      "Risotto al ragù di carne",
-      "Tortino di patate",
-      "Pane",
-      "Frutta"
-     ],
-     "merenda": "Frutta di stagione",
-     "note": "",
-     "disponibile": true
-    },
-    {
-     "date": "2026-12-18",
+     "date": "2026-12-22",
      "spuntino": "Cracker",
      "pranzo": [
-      "Crema di verdure con pasta",
-      "Ricotta",
-      "Cavolfiori gratinati",
-      "Pane",
-      "Frutta"
+      "Pasta al pomodoro",
+      "Petto o bocconcini di pollo panato",
+      "Spinaci all'olio",
+      "Pane integrale",
+      "Spremuta di arancia"
      ],
-     "merenda": "Succo di frutta senza zuccheri aggiunti e biscotti frollini al miele",
+     "merenda": "Frutta di stagione con biscotti frollini al cacao",
      "note": "",
      "disponibile": true
+    },
+    {
+     "date": "2026-12-23",
+     "spuntino": "",
+     "pranzo": [],
+     "merenda": "",
+     "note": "",
+     "disponibile": false
+    },
+    {
+     "date": "2026-12-24",
+     "spuntino": "",
+     "pranzo": [],
+     "merenda": "",
+     "note": "",
+     "disponibile": false
+    },
+    {
+     "date": "2026-12-25",
+     "spuntino": "",
+     "pranzo": [],
+     "merenda": "",
+     "note": "",
+     "disponibile": false
     }
    ]
   }
